@@ -1,0 +1,1 @@
+import{t as e}from"./motion.C4QOPb4o.js";var t=e(`#mbar`),n=()=>t.classList.toggle(`show`,scrollY>480);addEventListener(`scroll`,n,{passive:!0}),n(),e(`#mbChat`).addEventListener(`click`,()=>dispatchEvent(new CustomEvent(`chat:open`)));

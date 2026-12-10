@@ -1,0 +1,1 @@
+import{n as e}from"./motion.BrpXQ2WJ.js";var t=new IntersectionObserver(e=>e.forEach(e=>e.target.classList.toggle(`live`,e.isIntersecting)),{threshold:.05});e(`.scene`).forEach(e=>t.observe(e));

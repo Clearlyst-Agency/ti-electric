@@ -1,0 +1,1 @@
+import{s as e,t}from"./motion.BrpXQ2WJ.js";var n=t(`#sheet`);n.addEventListener(`reveal`,()=>setTimeout(()=>n.classList.add(`signed`),e?0:600));

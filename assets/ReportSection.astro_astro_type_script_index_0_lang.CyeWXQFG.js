@@ -1,1 +1,0 @@
-import{o as e,t}from"./motion.C4QOPb4o.js";var n=t(`#sheet`);n.addEventListener(`reveal`,()=>setTimeout(()=>n.classList.add(`signed`),e?0:600));

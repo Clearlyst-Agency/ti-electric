@@ -1,0 +1,1 @@
+import{n as e,t}from"./motion.BrpXQ2WJ.js";var n=t(`#steps`),r=e(`.step`,n),i=()=>{let e=n.getBoundingClientRect(),t=innerHeight,i=Math.min(1,Math.max(0,(t*.8-e.top)/(e.height+t*.3)));n.style.setProperty(`--p`,i.toFixed(3)),r.forEach((e,t)=>e.classList.toggle(`lit`,i>=t/r.length+.02))};addEventListener(`scroll`,i,{passive:!0}),addEventListener(`resize`,i),i();
